@@ -90,6 +90,15 @@ macOS 用户也可以通过 Homebrew 安装：
 brew install --cask termark-app/tap/termark
 ```
 
+## Scoop 安装
+
+Windows 用户可以通过 Scoop 安装（便携版，支持 x64 / arm64）：
+
+```powershell
+scoop bucket add termark https://github.com/termark-app/scoop-bucket
+scoop install termark
+```
+
 ## 反馈与支持
 
 遇到可复现的问题时，请在 [GitHub Discussions](https://github.com/termark-app/termark/discussions) 发帖，并尽量附上：
